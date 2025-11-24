@@ -1,0 +1,18 @@
+DATASET,Feature selection technique,,,,
+Parkinson,,ACC,Precison,Recall,F1 score
+,Mutual info,0.825,0.92,0.83,0.87
+,Fisher Score,0.794,0.75,0.8,0.76
+,Relief ,0.923,0.89,0.92,0.9
+,Pearson,0.871,0.83,0.91,0.85
+,,,,,
+Sonar,,ACC,Precison,Recall,F1 score
+,Mutual info,0.825,0.79,0.79,0.79
+,Fisher Score,0.738,0.74,0.74,0.74
+,Relief ,0.809,0.81,0.81,0.81
+,Pearson,0.761,0.79,0.75,0.75
+,,,,,
+Breast Cancer,,ACC,Precison,Recall,F1 score
+,Mutual info,0.956,0.95,0.96,0.95
+,Fisher Score,0.964,0.96,0.96,0.96
+,Relief ,0.947,0.94,0.94,0.94
+,Pearson,0.929,0.92,0.93,0.93
